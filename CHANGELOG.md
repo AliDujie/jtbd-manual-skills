@@ -98,4 +98,4 @@
 - `jtbd-sampling-design` —— 样本设计与招募
 - `jtbd-interview-guide` —— 三型访谈提纲生成
 
-第 07–20 篇对应的 skill 随连载节奏逐步放开，见 [docs/skill-手册对应表.md](docs/skill-手册对应表.md)。
+第 07 篇及以后对应的 skill 随连载节奏逐步放开，见 [docs/skill-手册对应表.md](docs/skill-手册对应表.md)。
