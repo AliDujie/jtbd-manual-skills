@@ -24,8 +24,8 @@
 | `13-jtbd-insight-quality` | 13 | 关卡 9 | jtbd-insight-quality | 四种废话识别、五层 So What、总-分-总结构与代价校验 |
 | `14-jtbd-innovation-signal` | 14 | 关卡 10 | jtbd-innovation-signal | 五种创新信号聚合、S/A/B/C 分级、与优先级田字格交叉校验 |
 | `15-jtbd-compensation-productize` | 15 | 关卡 11 | jtbd-compensation-productize | 补偿行为三条产品化路径、四种陷阱、从补偿到产品六步法 |
-| `16-jtbd-ost-loop` | 16 | 关卡 12 | jtbd-ost-loop | 机会陈述四要素、方案分岔、四种实验形态与判断依据 |
-| `17-jtbd-insight-adoption` | 17 | 关卡 13 | jtbd-insight-adoption | 三类隐形障碍、KPI 换账、沉没成本上叠、面子换环境、三条落地路径与四行卡 |
+| `16-jtbd-ost-loop` | 16 | 关卡 12 | jtbd-ost-loop | 机会陈述四要素、方案分岔、四种验证形态与判断依据 |
+| `17-jtbd-insight-adoption` | 17 | 关卡 13 | jtbd-insight-adoption | 三类隐形障碍、KPI 换账、沉没成本往上叠、面子换环境、三条落地路径与四行卡 |
 | `18-jtbd-constraint-dialog` | 18 | 关卡 14 | jtbd-constraint-dialog | 战略/供给/人情三类约束、动作方归因、左墙右墙与三种报告写法 |
 | `19-jtbd-ai-forge` | 19 | 关卡 15 | jtbd-ai-forge | 能否交给 AI 的三问、先试模型、四档分工、prompt 五段与幻觉复核 |
 | `20-jtbd-pitfall-library` | 20 | 关卡 16 | jtbd-pitfall-library | 24 个坑按症状定位、五类检查工具、健康度扫描与 AI 扫描复核 |
@@ -43,7 +43,7 @@
 
 每个 skill 是一个独立目录，核心是 `SKILL.md`（字段定义、评分标准、自检清单、prompt 骨架）。支持 skill 机制的 AI Agent 把整个目录放进它的 skills 目录即可被自动唤起；不支持的话，直接把 `SKILL.md` 粘进任何长上下文对话当工作手册用，效果一样。
 
-**安装时去掉目录名的篇号前缀**（含 `10b-` 这类写法），让目录名与 `SKILL.md` 里的 `name` 一致：
+**安装时去掉目录名的篇号前缀**（含 `03-04-`、`10b-` 这类写法），让目录名与 `SKILL.md` 里的 `name` 一致：
 
 ```bash
 # 例：安装 05 号 skill（目标路径换成你 Agent 的 skills 目录）
