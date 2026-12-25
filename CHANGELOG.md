@@ -25,7 +25,7 @@
 
 新增 4 件，覆盖连载第 17–20 篇（手册关卡 13–16）：
 
-- `jtbd-insight-adoption` —— 三类隐形障碍、KPI 换账、沉没成本上叠、面子换环境、OKR/PRD/委员会三条落地路径、Who/What/When/Why 四行卡与上线后回看
+- `jtbd-insight-adoption` —— 三类隐形障碍、KPI 换账、沉没成本往上叠、面子换环境、OKR/PRD/委员会三条落地路径、Who/What/When/Why 四行卡与上线后回看
 - `jtbd-constraint-dialog` —— 战略/供给/人情三类约束、动作方归因铁律、左墙右墙与三种报告写法、研究员的位置
 - `jtbd-ai-forge` —— 能否交给 AI 的三问、先试模型再谈边界、四档分工、关卡 0–14 分工大表、prompt 五段骨架、三种幻觉复核与团队策略
 - `jtbd-pitfall-library` —— 24 个坑按五类症状定位、五类现场检查工具、健康度扫描、根因归并与 AI 扫描复核
