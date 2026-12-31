@@ -46,8 +46,8 @@
 **安装时去掉目录名的篇号前缀**（含 `03-04-`、`10b-` 这类写法），让目录名与 `SKILL.md` 里的 `name` 一致：
 
 ```bash
-# 例：安装 05 号 skill（目标路径换成你 Agent 的 skills 目录）
-cp -R 05-jtbd-sampling-design /path/to/skills/jtbd-sampling-design
+# 例：在仓库根目录安装 05 号 skill（目标路径换成你 Agent 的 skills 目录）
+cp -R skills/05-jtbd-sampling-design /path/to/skills/jtbd-sampling-design
 ```
 
 目录名带编号是为了跟连载篇目一一对应，方便查找；`name` 保持原名是因为 Agent 按它识别和调用。
